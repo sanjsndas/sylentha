@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories · Sylentha Moonvine Passage</title>
+    <meta name="description" content="Explore the categories of the Sylentha Moonvine Passage digital grimoire — gardening wisdom, heirloom seeds, lunar rhythms, and earthly enchantments." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+    <style>
+        /* ============================================================
+           SYLENTHA MOONVINE PASSAGE — DESIGN SYSTEM (same as terms)
+           ============================================================ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --color-deep-forest: #1a2a1f;
+            --color-moonlit-silver: #e8e4dc;
+            --color-aged-parchment: #f7f2e9;
+            --color-sage: #7a9b7a;
+            --color-dusk: #4a5d4a;
+            --color-herb: #3c5a3c;
+            --color-goldenroot: #b8a28c;
+            --color-shadow: rgba(26, 42, 31, 0.08);
+            --color-text-primary: #1e2b1e;
+            --color-text-secondary: #3d4f3d;
+            --color-border: #d6cec0;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Source Serif 4', Georgia, serif;
+            --font-script: 'Petit Formal Script', cursive;
+            --max-width: 1280px;
+            --reading-width: 720px;
+            --radius-sm: 4px;
+            --radius-md: 12px;
+            --radius-lg: 24px;
+            --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--color-aged-parchment);
+            color: var(--color-text-primary);
+            font-family: var(--font-serif);
+            font-weight: 400;
+            line-height: 1.7;
+            padding: 0;
+            margin: 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            line-height: 1.25;
+            color: var(--color-deep-forest);
+            letter-spacing: -0.01em;
+        }
+
+        .script {
+            font-family: var(--font-script);
+            font-weight: 400;
+            color: var(--color-sage);
+        }
+
+        .section-label {
+            font-family: var(--font-sans);
+            font-weight: 500;
+            font-size: 0.7rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--color-sage);
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            border-bottom: 2px solid var(--color-sage);
+            padding-bottom: 0.3rem;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.8rem;
+        }
+
+        .reading-container {
+            max-width: var(--reading-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* ---- Header / Navigation (identical) ---- */
+        .site-header {
+            padding: 1.8rem 0 1.2rem;
+            border-bottom: 1px solid var(--color-border);
+            background: var(--color-aged-parchment);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(6px);
+            background: rgba(247, 242, 233, 0.92);
+        }
+
+        .header-grid {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.5rem;
+        }
+
+        .brand {
+            display: flex;
+            align-items: baseline;
+            gap: 0.2rem;
+            text-decoration: none;
+            color: var(--color-deep-forest);
+        }
+
+        .brand-name {
+            font-family: var(--font-script);
+            font-size: 1.8rem;
+            line-height: 1;
+            color: var(--color-herb);
+        }
+
+        .brand-sub {
+            font-family: var(--font-sans);
+            font-weight: 300;
+            font-size: 0.65rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-text-secondary);
+            margin-left: 0.2rem;
+            opacity: 0.7;
+        }
+
+        .nav-primary {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-primary a {
+            font-family: var(--font-sans);
+            font-weight: 400;
+            font-size: 0.85rem;
+            color: var(--color-text-secondary);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color var(--transition-smooth);
+            border-bottom: 1px solid transparent;
+            padding-bottom: 0.2rem;
+        }
+
+        .nav-primary a:hover {
+            color: var(--color-deep-forest);
+            border-bottom-color: var(--color-sage);
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.6rem;
+            color: var(--color-deep-forest);
+            cursor: pointer;
+            padding: 0.2rem 0.4rem;
+        }
+
+        /* ---- categories hero ---- */
+        .categories-hero {
+            padding: 3rem 0 2rem;
+            border-bottom: 1px solid var(--color-border);
+            background: linear-gradient(170deg, #f7f2e9 0%, #ece4d8 100%);
+        }
+
+        .categories-hero h1 {
+            font-size: clamp(2.6rem, 6vw, 4.2rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .categories-hero h1 .script {
+            font-size: clamp(3rem, 7vw, 5rem);
+            display: inline-block;
+            margin-right: 0.1em;
+        }
+
+        .categories-hero .subtitle {
+            font-size: 1.2rem;
+            color: var(--color-text-secondary);
+            max-width: 600px;
+            margin-top: 0.5rem;
+        }
+
+        /* ---- categories grid ---- */
+        .categories-main {
+            padding: 3rem 0 4rem;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2.2rem;
+            margin-top: 1.5rem;
+        }
+
+        .category-card {
+            background: #fffcf7;
+            border-radius: var(--radius-md);
+            padding: 1.8rem 1.8rem 2rem;
+            box-shadow: 0 4px 14px rgba(26, 42, 31, 0.04);
+            transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+            border: 1px solid var(--color-border);
+        }
+
+        .category-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 28px rgba(26, 42, 31, 0.07);
+        }
+
+        .category-card .emoji {
+            font-size: 2.2rem;
+            line-height: 1;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .category-card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            color: var(--color-deep-forest);
+        }
+
+        .category-card p {
+            font-size: 0.95rem;
+            color: var(--color-text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .category-card .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 0.6rem;
+            margin-top: 0.8rem;
+        }
+
+        .category-card .tag-list span {
+            font-family: var(--font-sans);
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            background: var(--color-aged-parchment);
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            color: var(--color-dusk);
+            border: 1px solid var(--color-border);
+        }
+
+        .category-card .read-link {
+            display: inline-block;
+            margin-top: 0.8rem;
+            font-family: var(--font-sans);
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: var(--color-herb);
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: border-color var(--transition-smooth);
+        }
+
+        .category-card .read-link:hover {
+            border-bottom-color: var(--color-sage);
+        }
+
+        /* ---- footer (same) ---- */
+        .site-footer {
+            background: var(--color-deep-forest);
+            color: #d6cec0;
+            padding: 3rem 0 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 2.5rem;
+            border-bottom: 1px solid rgba(214, 206, 192, 0.2);
+            padding-bottom: 2.5rem;
+        }
+
+        .footer-brand .brand-name {
+            font-size: 2rem;
+            color: var(--color-aged-parchment);
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            max-width: 280px;
+            opacity: 0.8;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-sans);
+            font-weight: 500;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--color-aged-parchment);
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-col a {
+            display: block;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            color: #b8aaa0;
+            text-decoration: none;
+            padding: 0.2rem 0;
+            transition: color var(--transition-smooth);
+        }
+
+        .footer-col a:hover {
+            color: #fff;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding-top: 1.5rem;
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            color: #8a7e74;
+        }
+
+        /* ---- responsive ---- */
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-primary {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                padding: 1rem 0 0.5rem;
+                gap: 0.8rem;
+            }
+            .nav-primary.open {
+                display: flex;
+            }
+            .nav-toggle {
+                display: block;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 1.8rem;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .categories-hero h1 {
+                font-size: 2.4rem;
+            }
+            .categories-hero h1 .script {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--color-sage);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header" role="banner">
+        <div class="container header-grid">
+            <a href="index.html" class="brand" aria-label="Sylentha Moonvine Passage Home">
+                <span class="brand-name">Sylentha</span>
+                <span class="brand-sub">Moonvine Passage</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☯</button>
+            <nav class="nav-primary" id="primaryNav" role="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html" aria-current="page">Terms Of Privacy</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookies Policy</a>
+                <a href="disclaimer.html">Disclaimer</a>
+                <a href="categories.html">Categories</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== CATEGORIES HERO ========== -->
+    <section class="categories-hero">
+        <div class="container">
+            <h1>
+                <span class="script">Sylentha</span> Moonvine Passage
+            </h1>
+            <p class="subtitle">Wander through the gardens of knowledge — each category a plot of earthly wisdom.</p>
+        </div>
+    </section>
+
+    <!-- ========== CATEGORIES MAIN ========== -->
+    <main class="categories-main">
+        <div class="container">
+            <span class="section-label">Explore</span>
+            <h2 style="font-size: 2rem; margin-bottom: 0.2rem;">All Categories</h2>
+            <p style="color: var(--color-text-secondary); margin-bottom: 1rem;">From heirloom seeds to lunar lore, find your path through the passage.</p>
+
+            <div class="categories-grid">
+                <!-- Card 1 -->
+                <article class="category-card">
+                    <span class="emoji">🌱</span>
+                    <h3>Heirloom Seeds</h3>
+                    <p>Stories of seeds passed down through generations — heritage, flavor, and resilience.</p>
+                    <div class="tag-list">
+                        <span>tomato</span>
+                        <span>bean</span>
+                        <span>corn</span>
+                        <span>saving</span>
+                    </div>
+                    <a href="#" class="read-link">View articles →</a>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="category-card">
+                    <span class="emoji">🌙</span>
+                    <h3>Lunar Rhythms</h3>
+                    <p>Planting by the moon, harvesting by the stars — celestial timing for earthly gardens.</p>
+                    <div class="tag-list">
+                        <span>phases</span>
+                        <span>planting calendar</span>
+                        <span>folk wisdom</span>
+                    </div>
+                    <a href="#" class="read-link">View articles →</a>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="category-card">
+                    <span class="emoji">🧑‍🌾</span>
+                    <h3>Roots &amp; Remedies</h3>
+                    <p>Medicinal herbs, tinctures, and the forgotten art of the apothecary garden.</p>
+                    <div class="tag-list">
+                        <span>chamomile</span>
+                        <span>echinacea</span>
+                        <span>infusions</span>
+                    </div>
+                    <a href="#" class="read-link">View articles →</a>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="category-card">
+                    <span class="emoji">📜</span>
+                    <h3>Grimoire Essays</h3>
+                    <p>Deep dives into garden philosophy, seasonal rites, and the poetry of soil.</p>
+                    <div class="tag-list">
+                        <span>seasonal</span>
+                        <span>reflection</span>
+                        <span>earth ethics</span>
+                    </div>
+                    <a href="#" class="read-link">View articles →</a>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="category-card">
+                    <span class="emoji">🌸</span>
+                    <h3>Pollinator Sanctuaries</h3>
+                    <p>Inviting bees, butterflies, and beneficial insects into the heart of the garden.</p>
+                    <div class="tag-list">
+                        <span>native plants</span>
+                        <span>bee hotels</span>
+                        <span>butterfly</span>
+                    </div>
+                    <a href="#" class="read-link">View articles →</a>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="category-card">
+                    <span class="emoji">🍂</span>
+                    <h3>Seasonal Almanac</h3>
+                    <p>What to plant, tend, and harvest as the wheel of the year turns.</p>
+                    <div class="tag-list">
+                        <span>spring</span>
+                        <span>autumn</span>
+                        <span>frost dates</span>
+                    </div>
+                    <a href="#" class="read-link">View articles →</a>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="brand-name">Sylentha</span> <span style="color:var(--color-aged-parchment); opacity:0.6;">Moonvine Passage</span>
+                    <p>A digital grimoire for the earthly gardener. Cultivating wisdom through heirloom seeds, lunar rhythms, and the forgotten language of roots.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <a href="#">Journal</a>
+                    <a href="#">Categories</a>
+                    <a href="#">Archive</a>
+                    <a href="#">Resources</a>
+                </div>
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <a href="about.html">Our Story</a>
+                    <a href="#">Authors</a>
+                    <a href="#">Editorial Policy</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="cookies.html">Cookie Policy</a>
+                    <a href="disclaimer.html">Disclaimer</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Sylentha Moonvine Passage. All rights reserved.</span>
+                <span>Made with earth and ink.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== JAVASCRIPT (mobile nav toggle) ========== -->
+    <script>
+        (function() {
+            const toggleBtn = document.getElementById('navToggle');
+            const nav = document.getElementById('primaryNav');
+
+            if (toggleBtn && nav) {
+                toggleBtn.addEventListener('click', function() {
+                    const isOpen = nav.classList.toggle('open');
+                    toggleBtn.setAttribute('aria-expanded', isOpen);
+                });
+            }
+
+            document.querySelectorAll('#primaryNav a').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (nav.classList.contains('open')) {
+                        nav.classList.remove('open');
+                        toggleBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

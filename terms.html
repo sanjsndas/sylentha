@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Use · Sylentha Moonvine Passage</title>
+    <meta name="description" content="Terms of use for the Sylentha Moonvine Passage digital grimoire — gardening wisdom, heirloom seeds, and lunar rhythms." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+    <style>
+        /* ============================================================
+           SYLENTHA MOONVINE PASSAGE — DESIGN SYSTEM (same as about)
+           ============================================================ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --color-deep-forest: #1a2a1f;
+            --color-moonlit-silver: #e8e4dc;
+            --color-aged-parchment: #f7f2e9;
+            --color-sage: #7a9b7a;
+            --color-dusk: #4a5d4a;
+            --color-herb: #3c5a3c;
+            --color-goldenroot: #b8a28c;
+            --color-shadow: rgba(26, 42, 31, 0.08);
+            --color-text-primary: #1e2b1e;
+            --color-text-secondary: #3d4f3d;
+            --color-border: #d6cec0;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Source Serif 4', Georgia, serif;
+            --font-script: 'Petit Formal Script', cursive;
+            --max-width: 1280px;
+            --reading-width: 720px;
+            --radius-sm: 4px;
+            --radius-md: 12px;
+            --radius-lg: 24px;
+            --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--color-aged-parchment);
+            color: var(--color-text-primary);
+            font-family: var(--font-serif);
+            font-weight: 400;
+            line-height: 1.7;
+            padding: 0;
+            margin: 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            line-height: 1.25;
+            color: var(--color-deep-forest);
+            letter-spacing: -0.01em;
+        }
+
+        .script {
+            font-family: var(--font-script);
+            font-weight: 400;
+            color: var(--color-sage);
+        }
+
+        .section-label {
+            font-family: var(--font-sans);
+            font-weight: 500;
+            font-size: 0.7rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--color-sage);
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            border-bottom: 2px solid var(--color-sage);
+            padding-bottom: 0.3rem;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.8rem;
+        }
+
+        .reading-container {
+            max-width: var(--reading-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* ---- Header / Navigation (identical) ---- */
+        .site-header {
+            padding: 1.8rem 0 1.2rem;
+            border-bottom: 1px solid var(--color-border);
+            background: var(--color-aged-parchment);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(6px);
+            background: rgba(247, 242, 233, 0.92);
+        }
+
+        .header-grid {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.5rem;
+        }
+
+        .brand {
+            display: flex;
+            align-items: baseline;
+            gap: 0.2rem;
+            text-decoration: none;
+            color: var(--color-deep-forest);
+        }
+
+        .brand-name {
+            font-family: var(--font-script);
+            font-size: 1.8rem;
+            line-height: 1;
+            color: var(--color-herb);
+        }
+
+        .brand-sub {
+            font-family: var(--font-sans);
+            font-weight: 300;
+            font-size: 0.65rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-text-secondary);
+            margin-left: 0.2rem;
+            opacity: 0.7;
+        }
+
+        .nav-primary {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-primary a {
+            font-family: var(--font-sans);
+            font-weight: 400;
+            font-size: 0.85rem;
+            color: var(--color-text-secondary);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color var(--transition-smooth);
+            border-bottom: 1px solid transparent;
+            padding-bottom: 0.2rem;
+        }
+
+        .nav-primary a:hover {
+            color: var(--color-deep-forest);
+            border-bottom-color: var(--color-sage);
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.6rem;
+            color: var(--color-deep-forest);
+            cursor: pointer;
+            padding: 0.2rem 0.4rem;
+        }
+
+        /* ---- terms hero ---- */
+        .terms-hero {
+            padding: 3rem 0 2rem;
+            border-bottom: 1px solid var(--color-border);
+            background: linear-gradient(170deg, #f7f2e9 0%, #ece4d8 100%);
+        }
+
+        .terms-hero h1 {
+            font-size: clamp(2.6rem, 6vw, 4.2rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .terms-hero h1 .script {
+            font-size: clamp(3rem, 7vw, 5rem);
+            display: inline-block;
+            margin-right: 0.1em;
+        }
+
+        .terms-hero .subtitle {
+            font-size: 1.2rem;
+            color: var(--color-text-secondary);
+            max-width: 600px;
+            margin-top: 0.5rem;
+        }
+
+        /* ---- main content (terms) ---- */
+        .terms-main {
+            padding: 3rem 0 4rem;
+        }
+
+        .terms-content {
+            max-width: var(--reading-width);
+            margin: 0 auto;
+        }
+
+        .terms-content h2 {
+            font-size: 1.8rem;
+            margin-top: 2.4rem;
+            margin-bottom: 0.8rem;
+            border-bottom: 1px solid var(--color-border);
+            padding-bottom: 0.4rem;
+        }
+
+        .terms-content h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .terms-content h3 {
+            font-size: 1.2rem;
+            margin-top: 1.8rem;
+            margin-bottom: 0.4rem;
+            font-weight: 600;
+        }
+
+        .terms-content p {
+            margin-bottom: 1.2rem;
+            color: var(--color-text-secondary);
+            font-size: 1.05rem;
+        }
+
+        .terms-content ul {
+            margin: 0.8rem 0 1.2rem 1.8rem;
+            color: var(--color-text-secondary);
+        }
+
+        .terms-content ul li {
+            margin-bottom: 0.4rem;
+            font-size: 1.05rem;
+        }
+
+        .terms-content .highlight-box {
+            background: #fffcf7;
+            border-left: 4px solid var(--color-sage);
+            padding: 1.2rem 1.8rem;
+            margin: 1.8rem 0;
+            border-radius: var(--radius-sm);
+            font-style: italic;
+            color: var(--color-text-secondary);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+
+        .terms-content .highlight-box strong {
+            color: var(--color-deep-forest);
+        }
+
+        /* ---- footer (same) ---- */
+        .site-footer {
+            background: var(--color-deep-forest);
+            color: #d6cec0;
+            padding: 3rem 0 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 2.5rem;
+            border-bottom: 1px solid rgba(214, 206, 192, 0.2);
+            padding-bottom: 2.5rem;
+        }
+
+        .footer-brand .brand-name {
+            font-size: 2rem;
+            color: var(--color-aged-parchment);
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            max-width: 280px;
+            opacity: 0.8;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-sans);
+            font-weight: 500;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--color-aged-parchment);
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-col a {
+            display: block;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            color: #b8aaa0;
+            text-decoration: none;
+            padding: 0.2rem 0;
+            transition: color var(--transition-smooth);
+        }
+
+        .footer-col a:hover {
+            color: #fff;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding-top: 1.5rem;
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            color: #8a7e74;
+        }
+
+        /* ---- responsive ---- */
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-primary {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                padding: 1rem 0 0.5rem;
+                gap: 0.8rem;
+            }
+            .nav-primary.open {
+                display: flex;
+            }
+            .nav-toggle {
+                display: block;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 1.8rem;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .terms-hero h1 {
+                font-size: 2.4rem;
+            }
+            .terms-hero h1 .script {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .terms-content ul {
+                margin-left: 1.2rem;
+            }
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--color-sage);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header" role="banner">
+        <div class="container header-grid">
+            <a href="index.html" class="brand" aria-label="Sylentha Moonvine Passage Home">
+                <span class="brand-name">Sylentha</span>
+                <span class="brand-sub">Moonvine Passage</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☯</button>
+            <nav class="nav-primary" id="primaryNav" role="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html" aria-current="page">Terms Of Privacy</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookies Policy</a>
+                <a href="disclaimer.html">Disclaimer</a>
+                <a href="categories.html">Categories</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== TERMS HERO ========== -->
+    <section class="terms-hero">
+        <div class="container">
+            <h1>
+                <span class="script">Sylentha</span> Moonvine Passage
+            </h1>
+            <p class="subtitle">Terms of Use — the quiet agreement between the garden and the gardener.</p>
+        </div>
+    </section>
+
+    <!-- ========== TERMS MAIN ========== -->
+    <main class="terms-main">
+        <div class="container">
+            <div class="terms-content">
+                <span class="section-label">Legal</span>
+                <h2>Our Terms of Use</h2>
+                <p>
+                    Welcome to <strong>Sylentha Moonvine Passage</strong>. By using this website, you agree to the following terms. 
+                    They are written not as walls, but as a gentle framework to protect the wisdom we share.
+                </p>
+
+                <h2>1. Acceptance of Terms</h2>
+                <p>
+                    By accessing or using any part of this site, you accept these terms in full. If you do not agree, 
+                    please do not use our content. We reserve the right to update these terms at any time; continued use 
+                    constitutes acceptance of any changes.
+                </p>
+
+                <h2>2. Intellectual Property</h2>
+                <p>
+                    All content — including text, illustrations, graphics, and original recipes — is the property of 
+                    Sylentha Moonvine Passage unless otherwise noted. You may share our content for personal, non‑commercial 
+                    use with proper credit, but you may not reproduce, sell, or exploit it without written permission.
+                </p>
+                <div class="highlight-box">
+                    “The wisdom of the soil is ancient and free, but the vessels that carry it deserve respect.”
+                </div>
+
+                <h2>3. User Contributions</h2>
+                <p>
+                    We welcome comments, stories, and questions. By submitting content, you grant us a non‑exclusive, 
+                    royalty‑free license to publish, edit, or remove it. We reserve the right to moderate contributions 
+                    to maintain a respectful and safe space.
+                </p>
+
+                <h2>4. Accuracy &amp; Reliability</h2>
+                <p>
+                    We strive to offer accurate, well‑researched information, but gardening is an art informed by nature, 
+                    and nature is ever‑changing. We do not guarantee the completeness or timeliness of our content. 
+                    Always cross‑reference with local conditions and trusted resources.
+                </p>
+
+                <h2>5. External Links</h2>
+                <p>
+                    Our site may link to third‑party websites. We are not responsible for their content, privacy practices, 
+                    or availability. Links do not imply endorsement.
+                </p>
+
+                <h2>6. Limitation of Liability</h2>
+                <p>
+                    To the fullest extent permitted by law, Sylentha Moonvine Passage is not liable for any direct, 
+                    indirect, or incidental damages arising from your use of this site or reliance on its content. 
+                    Gardening involves physical activity and natural materials — always exercise care.
+                </p>
+
+                <h2>7. Privacy &amp; Cookies</h2>
+                <p>
+                    Your privacy matters. Please review our 
+                    <a href="privacy.html" style="color: var(--color-herb);">Privacy Policy</a> and 
+                    <a href="cookies.html" style="color: var(--color-herb);">Cookies Policy</a> to understand how we handle 
+                    your data. By using the site, you consent to our use of cookies as described.
+                </p>
+
+                <h2>8. Governing Law</h2>
+                <p>
+                    These terms are governed by the laws of the place where we root ourselves, without regard to conflict 
+                    of law principles. Any disputes will be settled in the spirit of dialogue, not litigation.
+                </p>
+
+                <h2>9. Contact</h2>
+                <p>
+                    If you have questions about these terms, please reach out through our 
+                    <a href="contact.html" style="color: var(--color-herb);">contact page</a>. We are always glad to hear 
+                    from fellow gardeners.
+                </p>
+
+                <p style="margin-top: 2.5rem; font-style: italic; color: var(--color-text-secondary);">
+                    Last updated: 17 August 2026
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="brand-name">Sylentha</span> <span style="color:var(--color-aged-parchment); opacity:0.6;">Moonvine Passage</span>
+                    <p>A digital grimoire for the earthly gardener. Cultivating wisdom through heirloom seeds, lunar rhythms, and the forgotten language of roots.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <a href="#">Journal</a>
+                    <a href="#">Categories</a>
+                    <a href="#">Archive</a>
+                    <a href="#">Resources</a>
+                </div>
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <a href="about.html">Our Story</a>
+                    <a href="#">Authors</a>
+                    <a href="#">Editorial Policy</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="cookies.html">Cookie Policy</a>
+                    <a href="disclaimer.html">Disclaimer</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Sylentha Moonvine Passage. All rights reserved.</span>
+                <span>Made with earth and ink.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== JAVASCRIPT (mobile nav toggle) ========== -->
+    <script>
+        (function() {
+            const toggleBtn = document.getElementById('navToggle');
+            const nav = document.getElementById('primaryNav');
+
+            if (toggleBtn && nav) {
+                toggleBtn.addEventListener('click', function() {
+                    const isOpen = nav.classList.toggle('open');
+                    toggleBtn.setAttribute('aria-expanded', isOpen);
+                });
+            }
+
+            document.querySelectorAll('#primaryNav a').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (nav.classList.contains('open')) {
+                        nav.classList.remove('open');
+                        toggleBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
